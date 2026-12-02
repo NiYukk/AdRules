@@ -5,8 +5,8 @@
 ! Expires: 24 Hours
 ! Description: 该规则适用于移动端浏览器，如via, Vivaldi, X Browser
 ! Description: 该规则合并自EasyList Lite, Easylist China, CJX's Annoyance List, 乘风视频过滤规则, Adblock Warning Removal List, 酷安大萌主的规则, 去APP下载广告规则, 百度超级净化和一些额外规则
-! Version: 2026-12-01 21:37:34（北京时间）
-! Total count: 229086
+! Version: 2026-12-03 03:38:34（北京时间）
+! Total count: 229088
  $doc,removeparam=CLRTags,domain=microsoft.com|windows.com
  $doc,removeparam=enc_em,domain=bleacherreport.com|fave.co|weather.com
 ###AC_ad
@@ -14230,6 +14230,8 @@ $doc,removeparam=_ga,domain=~login.aliexpress.*
 $doc,removeparam=_hsenc
 $doc,removeparam=_p_rfs,domain=temu.com
 $doc,removeparam=_rand,domain=~goofish.com
+$doc,removeparam=_su_rec,domain=joinmastodon.org|oldphoneworks.com
+$doc,removeparam=_su_rec_id,domain=joinmastodon.org|oldphoneworks.com
 $doc,removeparam=_x_ads_account,domain=temu.com
 $doc,removeparam=_x_ads_channel,domain=temu.com
 $doc,removeparam=_x_ads_creative_id,domain=temu.com
@@ -14279,6 +14281,7 @@ $doc,removeparam=coagent
 $doc,removeparam=correlationId,domain=adobe.com|costco.com
 $doc,removeparam=cotracking
 $doc,removeparam=ct,domain=apple.com|bumble.com|newsroom.co.nz
+$doc,removeparam=cta,domain=deepl.com|virginatlantic.com
 $doc,removeparam=curator_clanid,domain=store.steampowered.com|steamcommunity.com
 $doc,removeparam=dTribesID
 $doc,removeparam=dartycid
@@ -15572,7 +15575,7 @@ $removeparam=reddaid,domain=reddit.app.link
 $removeparam=redirect_log_mongo_id
 $removeparam=redirect_mongo_id
 $removeparam=redirect_source,domain=mozilla.org|firefox.com
-$removeparam=ref,doc,domain=404media.co|abebooks.com|accounts.binance.com|adobe.com|airplanes.live|akuankka.fi|albiononline.com|altcustoms.com|app.blockfi.com|arvopaperi.fi|audible.*|baidu.com|bestbuy.com|bing.com|bitlox.com|bitwarden.com|blinkforhome.com|blogit.fi|bookdepository.com|brave.com|browserstack.com|business.twitter.com|buzzfeed.com|buzzfeednews.com|bybit.com|catch.com.au|cmjornal.pt|codehs.com|comixology.*|coop.no|cloud.community.metrolinx.com|daily.dev|datafa.st|deal.no|dell.com|depot.dev|digidip.net|domains.ch|droix.net|eodhistoricaldata.com|eset.com|etsy.com|ettoday.net|eventbrite.*|emsisoft.com|expo.io|facebook.*|facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion|fairphone.com|fig.io|foreca.*|freebies.indiegala.com|gallery.so|geeksforgeeks.org|github.io|goodreads.com|greenhouse.io|hintaopas.fi|hintaseuranta.fi|hs.fi|idenati.com|ikea.com|iltapulu.fi|imdb.com|is.fi|jasonsavard.com|kauppalehti.fi|kesaduuni.org|kickstarter.com|ku.fi|lex.page|mastermind.ac|mediuutiset.fi|megapornfreehd.com|medal.tv|merrell.com|mikrobitti.fi|motouutiset.fi|nebula.tv|oikotie.fi|omataloyhtio.fi|openspeedtest.com|paralino.com|proton.me|protonvpn.com|puutarha.net|rakentaja.fi|record.pt|reddit.com|reddittorjg6rue252oqsxryoxengawnmo46qy4kyii5wtqnwfj4ooad.onion|remppatori.fi|rephrasy.ai|resourify.com|sahkovertailu.fi|sanoma.fi|scandinavianphoto.fi|schibsted.fi|semrush.com|shein.com|shodan.io|shopping.google.*|sketch.com|spiegel.de|sportskeeda.com|snapchat.com|storyhouseegmont.fi|student.com|suomi24.fi|talouselama.fi|target.com|tekniikkatalous.fi|telsu.fi|thedailybeast.com|theregister.com|thestack.technology|tivi.fi|t.ly|tokenmetrics.com|twitch.tv|udemy.com|uusisuomi.fi|umami.is|vultr.com|webhallen.no|woot.com|wormhole.app|yle.fi|zappos.com|zulily.com|emag.ro|account.microsoft.com|tierlist.com|lastampa.it|repubblica.it|ilsecoloxix.it|gelocal.it|limesonline.com|huffingtonpost.*|hcaptcha.com|hola.org|walmarthealth.phoxbook.ca|weather.com|zeroapply.co
+$removeparam=ref,doc,domain=404media.co|abebooks.com|accounts.binance.com|adobe.com|airplanes.live|akuankka.fi|albiononline.com|altcustoms.com|app.blockfi.com|arvopaperi.fi|audible.*|baidu.com|bestbuy.com|bing.com|bitlox.com|bitwarden.com|blinkforhome.com|blogit.fi|bookdepository.com|brave.com|browserstack.com|business.twitter.com|buzzfeed.com|buzzfeednews.com|bybit.com|catch.com.au|cmjornal.pt|codehs.com|comixology.*|coop.no|cloud.community.metrolinx.com|daily.dev|datafa.st|deal.no|dell.com|depot.dev|digidip.net|domains.ch|droix.net|eodhistoricaldata.com|eset.com|etsy.com|ettoday.net|eventbrite.*|emsisoft.com|expo.io|facebook.*|facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion|fairphone.com|fig.io|foreca.*|freebies.indiegala.com|gallery.so|geeksforgeeks.org|github.io|goodreads.com|greenhouse.io|hintaopas.fi|hintaseuranta.fi|hs.fi|idenati.com|ikea.com|iltapulu.fi|imdb.com|is.fi|jasonsavard.com|kauppalehti.fi|kesaduuni.org|kickstarter.com|ku.fi|lex.page|mastermind.ac|mediuutiset.fi|megapornfreehd.com|medal.tv|merrell.com|mikrobitti.fi|motouutiset.fi|nebula.tv|oikotie.fi|omataloyhtio.fi|openspeedtest.com|paralino.com|proton.me|protonvpn.com|puutarha.net|rakentaja.fi|record.pt|reddit.com|reddittorjg6rue252oqsxryoxengawnmo46qy4kyii5wtqnwfj4ooad.onion|remppatori.fi|rephrasy.ai|resourify.com|sahkovertailu.fi|sanoma.fi|scandinavianphoto.fi|schibsted.fi|semrush.com|shein.com|shodan.io|shopping.google.*|sketch.com|spiegel.de|sportskeeda.com|snapchat.com|storyhouseegmont.fi|student.com|suomi24.fi|talouselama.fi|target.com|tekniikkatalous.fi|telsu.fi|thedailybeast.com|theregister.com|thestack.technology|thehub.ca|tivi.fi|t.ly|tokenmetrics.com|twitch.tv|udemy.com|uusisuomi.fi|umami.is|vultr.com|webhallen.no|woot.com|wormhole.app|yle.fi|zappos.com|zulily.com|emag.ro|account.microsoft.com|tierlist.com|lastampa.it|repubblica.it|ilsecoloxix.it|gelocal.it|limesonline.com|huffingtonpost.*|hcaptcha.com|hola.org|walmarthealth.phoxbook.ca|weather.com|zeroapply.co
 $removeparam=refDomain
 $removeparam=refRID
 $removeparam=ref_campaign
@@ -43137,6 +43140,7 @@ content.techgig.com##.first-arti-banner
 content.techgig.com##.gutter-banner
 content.techgig.com##.main-content-polls
 content.techgig.com##.top-banner-bx
+content/uploads/$script
 contents.internet.apps.samsung.com##.page-bar
 controleng.com##.product-home--container
 convars.com##.da14
@@ -68171,7 +68175,6 @@ tieba.baidu.com##.tbui_fbar_down.tbui_aside_fbar_button
 tieba.baidu.com##.tbui_slideshow_slide
 tieba.baidu.com##.top-guide-wrap.top-guide
 tieba.baidu.com##.top_toutu_admarks
-tieba.baidu.com##.wake-app-btn
 tieba.baidu.com##.ylh-ad-container
 tieba.baidu.com##.ylh-ad-wrap
 tieba.baidu.com##div.father_cut_daoliu
@@ -115497,7 +115500,6 @@ zzzyk.com###Tinfo
 ||deepintent.com^$third-party
 ||deepl.com/pro$removeparam=pdf
 ||deepl.com/web/statistics
-||deepl.com^$doc,removeparam=cta
 ||deeplearning.ai^$removeparam=_hsenc
 ||deeplearning.ai^$removeparam=_hsmi
 ||deeplearning.ai^$removeparam=ecid
@@ -119156,6 +119158,7 @@ zzzyk.com###Tinfo
 ||dstimaariracon.org^
 ||dstinb.com^
 ||dstjar.com^
+||dstmsz.click^
 ||dstnwp.com^
 ||dstpwgogbw.com^
 ||dstqck.com^
@@ -168238,8 +168241,6 @@ zzzyk.com###Tinfo
 ||oldgladly.com^
 ||oldies.name/oldn/
 ||oldlandoftly.shop^
-||oldphoneworks.com^$doc,removeparam=_su_rec
-||oldphoneworks.com^$doc,removeparam=_su_rec_id
 ||oldstersunspot.com^
 ||oldulgk.cn^
 ||oleanaonerous.cyou^
@@ -203410,6 +203411,7 @@ zzzyk.com###Tinfo
 ||thehill.com^$removeparam=emailb
 ||thehiveworks.com/*/fallback.js$domain=snafu-comics.com
 ||thehour.com/413gkwMT/init.js
+||thehub.ca^$doc,removeparam=hubcta
 ||thehun.net/banners/
 ||theindependentbd.com/assets/images/banner/
 ||theinfatuation.com/api/logger
