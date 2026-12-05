@@ -5,7 +5,7 @@
 ! Expires: 24 Hours
 ! Description: 该规则适用于移动端浏览器，如via, Vivaldi, X Browser
 ! Description: 该规则合并自EasyList Lite, Easylist China, CJX's Annoyance List, 乘风视频过滤规则, Adblock Warning Removal List, 酷安大萌主的规则, 去APP下载广告规则, 百度超级净化和一些额外规则
-! Version: 2026-12-04 20:26:59（北京时间）
+! Version: 2026-12-05 13:37:53（北京时间）
 ! Total count: 229088
  $doc,removeparam=CLRTags,domain=microsoft.com|windows.com
  $doc,removeparam=enc_em,domain=bleacherreport.com|fave.co|weather.com
@@ -55866,6 +55866,7 @@ m9.news##.m9-banner-ad
 m9.news##.main-content > p:has(> ins.adsbygoogle)
 m9.news#$#.m9-ad-modal { display: none !important; }
 m9.news#$#body { overflow: auto !important; }
+m^$third-party
 ma-bank.net#@#.ad_top
 ma-x.org##.k2cd89-hide
 maalaimalar.com#%#//scriptlet("prevent-addEventListener", "load", "adblock")
@@ -65930,7 +65931,6 @@ sreality.cz###top-brand
 srnky.com,lnbzi.com#%#//scriptlet('abort-on-stack-trace', 'document.createElement', 'new Promise')
 srugim.co.il##.ads_cube
 srulad.com###pause_banner
-srv.com^
 srvy.ninja#%#//scriptlet('prevent-xhr', 'adsbygoogle')
 srzc.com##.topgg
 ssh-tunnel.net##.text-ads
