@@ -5,8 +5,8 @@
 ! Expires: 24 Hours
 ! Description: 该规则适用于移动端浏览器，如via, Vivaldi, X Browser
 ! Description: 该规则合并自EasyList Lite, Easylist China, CJX's Annoyance List, 乘风视频过滤规则, Adblock Warning Removal List, 酷安大萌主的规则, 去APP下载广告规则, 百度超级净化和一些额外规则
-! Version: 2026-12-11 21:09:43（北京时间）
-! Total count: 229094
+! Version: 2026-12-12 21:17:20（北京时间）
+! Total count: 229102
  $doc,removeparam=CLRTags,domain=microsoft.com|windows.com
  $doc,removeparam=enc_em,domain=bleacherreport.com|fave.co|weather.com
 ###AC_ad
@@ -14100,6 +14100,7 @@
 ##vg-pause-f
 ##zeus-ad
 #189
+#@#.ad-zone-container
 $$script:contains(/^(?=.{2000,25000}$)(?=.*adcashMacros.*zoneSett.*$).*/s)
 $cookie=/^adb\$|adb\.key/,domain=iprima.cz
 $cookie=/adb\.key/,domain=expres.cz|televizeseznam.cz|ahaonline.cz|extra.cz|mobilmania.cz|idnes.cz|aktuality.sk|aktualne.cz|blesk.cz|centrum.cz|cnews.cz|e15.cz|karaoketexty.cz|novinky.cz|sport.cz|super.cz|tiscali.cz|zive.cz|antiyoutuber.cz|fights.cz|metro.cz
@@ -55112,6 +55113,7 @@ linuxtracker.org#@##adbar
 linuxtuto.com,thepcenthusiast.com,boundingintocomics.com,pridesource.com,thehouseofportable.com###custom_html-13
 linuxuprising.com#$#.pub_300x250.pub_300x250m.pub_728x90.text-ad.textAd.text_ad.text_ads.text-ads.text-ad-links.ad-text.adSense.adBlock.adContent.adBanner { display: block !important; }
 lionsroar.com#?#.elementor-section-wrap > section.elementor-section:has(div.elementor-widget-wrap > div.elementor-element > div.elementor-widget-container > div.elementor-text-editor > p:contains(/^ADVERTISEMENT$/))
+liquipedia.net##.fo-nttax-infobox > imary-12
 liquipedia.net#?#.fo-nttax-infobox > div:has(> .infobox-header:contains(Accommodation))
 liquipedia.net,wiki.teamliquid.net##.fo-nttax-infobox-adbox
 lisanarb.com#%#//scriptlet('abort-current-inline-script', 'document.createElement', 'adsbygoogle.js')
@@ -55314,6 +55316,7 @@ logi.im#%#//scriptlet("prevent-setTimeout", "ins.adsbygoogle")
 login.wyborcza.pl#@#.ads
 logoshejishi.com
 lohas.pixnet.net###box785805
+loigiaihay.coatureporn.com##.b-spot-section
 lokmat.com###beforehead
 lokmat.com###headerBanner
 lokmattimes.com###headerBanner
@@ -55550,6 +55553,7 @@ lzdcctv.cn##.ac_pc
 lzdcctv.cn##.focusmo + table
 lzdcctv.cn##.widget_ssr > a > img
 lzep.cn##.aside
+m###r_ad
 m-hentai.net##.galleryleftadcontainer
 m-hentai.net##.leaderboardcontainer
 m.07073.com##.main_content_tit + div
@@ -59037,6 +59041,7 @@ ninjakiwi.com###lightbox_all
 ninjakiwi.com###lightbox_osx_only
 ninjakiwi.com##.local-skin
 ninjatrader.com##.outerWrap_728
+nintendoeverytgynietrooe.com^
 nintendoeverything.com###nn_mobile_mpu4_temp
 nintendoeverything.com##.main .widget_text > div.custom-html-widget
 nintendolife.com###mastfoot
@@ -62489,6 +62494,7 @@ qq.com#@#.side_ad
 qq.com,sogou.com##.banner-vda
 qq.com,sogou.com##.daohang-gamecenter
 qq.com,yxad.com##.l_qq_com
+qq.cou.sg^
 qqaiqin.com#@#.ad_468
 qqdsw8.cn##.joe_index__ad
 qqdsw8.cn##.joe_post__ad
@@ -68726,6 +68732,7 @@ tportal.hr#%#//scriptlet("remove-class", "advertisingActive", "div.gpElement.has
 tportal.hr#%#//scriptlet('json-prune', 'options.displayBannerAfterEntry')
 tportal.hr#%#//scriptlet('set-constant', 'Object.prototype.displayBannerAfterEntry', 'emptyObj')
 tpu.ro##.banner-box
+tr
 tr.investing.com#$#.billboard_top_page_wrapper { padding-top: 120px !important; }
 tr.link#%#//scriptlet("set-constant", "xmlhttp", "noopFunc")
 tr.motor1.com##.m1-header-main > div.top-module
@@ -73429,6 +73436,7 @@ zzzyk.com###Tinfo
 |samsungcloudsolution.com^
 |samsungcloudsolution.net^
 |samsungqbe.com^
+||
 ||*.$image,redirect=1x1-transparent.gif,third-party,domain=rmdown.com
 ||*.$image,rewrite=abp-resource:1x1-transparent-gif,third-party,domain=rmdown.com
 ||*.bp.blogspot.com^$image,domain=4u2movie.com
