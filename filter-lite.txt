@@ -5,8 +5,8 @@
 ! Expires: 24 Hours
 ! Description: 该规则适用于移动端浏览器，如via, Vivaldi, X Browser
 ! Description: 该规则合并自EasyList Lite, Easylist China, CJX's Annoyance List, 乘风视频过滤规则, Adblock Warning Removal List, 酷安大萌主的规则, 去APP下载广告规则, 百度超级净化和一些额外规则
-! Version: 2026-12-29 13:34:37（北京时间）
-! Total count: 229090
+! Version: 2026-12-30 12:33:37（北京时间）
+! Total count: 229096
  $doc,removeparam=CLRTags,domain=microsoft.com|windows.com
  $doc,removeparam=enc_em,domain=bleacherreport.com|fave.co|weather.com
 ###AC_ad
@@ -40944,6 +40944,7 @@ boobychristmas.com##.bt-meet-and-fuck
 boobyday.com,gonewildday.com,poppornday.com###page > .menu-left:has(> div.btnhome)
 boobyday.com,gonewildday.com,poppornday.com##body > center:has(> div.bannerbottom)
 book.qidian.com#$##j-topBgBox + .crumbs-nav.top-op { margin-bottom: 10px !important; }
+book.washai.net##+js(set, __novelAdClickRuntime, 1)
 bookgew.com###AdsT
 booking.com##.js_sr_persuation_msg
 booking.com##.sr-motivate-messages
@@ -52686,8 +52687,6 @@ iqiyi.com###scrollWrap-vipbuy
 iqiyi.com###videoBuyContainer
 iqiyi.com###widget-jingdongAd
 iqiyi.com###zbsp
-iqiyi.com##+js(set, Object.prototype.blackscreenDuration, 1)
-iqiyi.com##+js(set, QiyiPlayerProphetData.a.data, {})
 iqiyi.com##.ad-seed
 iqiyi.com##.adBanner980
 iqiyi.com##.banner3
@@ -66386,6 +66385,8 @@ subtitletools.com##.hide-when-adblock
 sudoku-topical.com,sudoku-aktuell.de###billboard
 sudokugame.org#%#//scriptlet('trusted-replace-node-text', 'script', 'adjump', 'function adjump', 'function adjump(nd){var fy=document.getElementById("y").value;var fm=document.getElementById("m").value;var fd=document.getElementById("d").value;jump(nd,fy,fm,fd);};function _adjump')
 sudugu.cc,sudugu.*,nunuju.net,bz88888.net#%#//scriptlet('abort-current-inline-script', 'document.getElementsByTagName', '_mtj')
+suduguu.com##+js(set, nocopy, noopFunc)
+suduguu.com##.gg
 suffolknewsherald.com###story_one_by_one_group
 suizhoushi.com##.sznew_ad_top
 sukidesuost.info###custom_html-23
@@ -73414,6 +73415,7 @@ zzzyk.com###Tinfo
 |https://$script,third-party,xmlhttprequest,domain=mediafire.com,badfilter
 |https://$script,third-party,xmlhttprequest,domain=video-download.co,badfilter
 |https://$script,third-party,xmlhttprequest,domain=xvideos.com,badfilter
+|https://$third-party,script,domain=washai.net|suduguu.com
 |https://a.pr-cy.ru^$third-party
 |https://api.ithome.com/json/hot/dajia.json^$script
 |https://img.ithome.com/file/dylive/dylive.min.js^$script
@@ -99918,6 +99920,7 @@ zzzyk.com###Tinfo
 ||biqqavjzrmmkr.store^
 ||biqtlcqiutnjk.online^
 ||biquga.com/js/jvs.
+||biquge7.top^$third-party
 ||biquge700.com/h5/wap.
 ||biquge96.com/123.
 ||biqugie.com/js/wap.
@@ -196935,6 +196938,7 @@ zzzyk.com###Tinfo
 ||static.clixportal.com^
 ||static.cloud-suites.xyz^
 ||static.cloud.sbs.co.kr/common/js/*/sbs_log_module.min.js
+||static.cloudflareinsights.com/beacon.$script
 ||static.cloudflareinsights.com/beacon.min.js$domain=topsporter.net,redirect=nooptext
 ||static.cnbetacdn.com/frontend/vipics/$image
 ||static.come-bid.com^
@@ -217106,6 +217110,7 @@ zzzyk.com###Tinfo
 ||wasgiwiththinfeet.org^
 ||wasgiwiththinleld.org^
 ||wasgvfoivfaop.store^
+||washai.net/ad/
 ||washedadvance.com^
 ||washingexcheatjulid.cyou^
 ||washingmigraine.com^
@@ -221229,6 +221234,7 @@ zzzyk.com###Tinfo
 ||www.srvtrkxx2.com^
 ||www.star-cntr-5.com^
 ||www.subscriptions.nokiasiemensnetworks.com^
+||www.suduguu.com/config/$script
 ||www.sugh8yami.com^
 ||www.svr-prc-01.com^
 ||www.svr007phz.com^
