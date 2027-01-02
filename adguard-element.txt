@@ -5,8 +5,8 @@
 ! Expires: 24 Hours
 ! Description: 该规则适用于移动端AdGuard，主要为Adguard For Android
 ! Description: 该规则提取自自定义合并后的AdGuard规则，只包含元素过滤规则
-! Version: 2027-01-01 12:56:35（北京时间）
-! Total count: 96347
+! Version: 2027-01-02 12:28:45（北京时间）
+! Total count: 96346
  $doc,removeparam=CLRTags,domain=microsoft.com|windows.com
  $doc,removeparam=enc_em,domain=bleacherreport.com|fave.co|weather.com
 ###AC_ad
@@ -35419,7 +35419,6 @@ $~xmlhttprequest,removeparam=r,domain=tv2.no|linode.com|ledger.*|mrgay.com|odyse
 @@||youku.com/cms/player/userinfo/
 @@||youku.com/cms/playlog/get?
 @@||youku.com/cms/playlog/get?!Title: anti-AD for AdGuard
-@@||youku.com/cms/playlog/get?.abg
 @@||youmadcdn.xyz^$image,stealth=referrer,domain=mangabuddy.com
 @@||youmaker.com/js/prebid.js
 @@||youmaker.com/js/prebid.js$domain=epochtimes.com
@@ -43185,7 +43184,6 @@ depressionforums.org###tdi_72
 depressionforums.org##.tdi_66
 dermatologytimes.com##.pb-24
 dermnetnz.org##.advertisement__wrap
-dermnetnz.org##.trendMD
 dermstore.com,lookfantastic.com##.integration-sponsored-ads-pdp-container
 dermstore.com,lookfantastic.com##.sponsored-product-plp
 derpibooru.org###imagespns
@@ -44772,7 +44770,6 @@ eloutput.com###abn_singlestealer
 elperiodico.com#@#.adLoaded
 elsworld.cn#@##footer-banner
 elu24.ee##.section-branding-container
-emag.*##.card-item:has(.card-v2-badge-cmp > span.hidden)
 emag.*##.card-item:has(> .card-v2 .card-v2-badge-cmp > span.d-none)
 emailme.at##.ad-250x250
 emailnator.com###cookie-notice
@@ -45308,7 +45305,6 @@ evoke.ie##.evoke_billboard_single
 evoke.ie,extra.ie##.jw-player-video-widget
 evolife.cn##.leftTop_adv
 evowars.io#%#//scriptlet('set-constant', 'aiptag.adplayer', 'undefined')
-evsandbeyond.co.nz##.evsb-sponsors
 evtech.news##.article-ad-widget
 evtech.news##.article-top-hero-ad
 evtech.news##.home-intel-ad-stack
@@ -49061,7 +49057,9 @@ h-ciyuan.com###block-132
 h-ciyuan.com##.friend-links
 h-flash.com###ads_2
 h-flash.com###randomzone1
+h-flash.com#$#.pagehead { height: 200px !important; }
 h-flash.com#$#.pagehead { height: auto !important; }
+h-flash.com#@##ads_2
 h-game18.xyz#$#.adsbygoogle.Ad-Container.sidebar-ad.ad-slot.ad.ads.doubleclick.ad-placement.ad-placeholder.adbadge.BannerAd.adsbox { display: block !important; }
 h-game18.xyz#%#//scriptlet('prevent-setTimeout', 'adBlockDetected')
 h-game18.xyz#%#//scriptlet('prevent-xhr', 'pagead2.googlesyndication.com')
@@ -50668,7 +50666,6 @@ i-cable.com#@#.video_ad
 i-dont-care-about-cookies.eu#?##sidebar > #donations_sidebar + .row > .text-center > .adsbygoogle:upward(2)
 i-loadzone.com###download-btn-top
 i-loadzone.com###i-loadzone_com_678x280_main_top_responsive
-i-loadzone.com##.galaksion-ad
 i-part.com.tw###AdBanner785
 i-part.com.tw##.googleAD160x600
 i-part.com.tw##.newAd
@@ -51264,7 +51261,6 @@ imdb.com##.cornerstone_slot
 imdb.com##.promoted-provider
 imdb.com#$?#.interstitial-adWrapper { remove: true; }
 imeee.cn##.DA336
-imeicheck.com##.imei-ad-shell
 imeteo.sk##.page-container__ad-container
 imeteo.sk#@#.is-ad
 img.easypass.cn
@@ -51724,6 +51720,7 @@ insurancebusinessmag.com##.ad-wrapper-billboard-v2
 insurancejournal.com##.bzn
 intechopen.com##.ad-wraper
 intechopen.com##.ads-link
+intellinews.com##.promo-slot
 intercelestial.com##.swal2-container
 intercelestial.com##html > div
 intercelestial.com#%#(()=>{try{const re=/__tlm|uaForged|preForged|byp_tamper/,big=function(v){try{return typeof v==="string"&&v.length>20000&&re.test(v)}catch(e){return false}},p=function(proto,key){try{const d=Object.getOwnPropertyDescriptor(proto,key);if(!d||!d.set)return;Object.defineProperty(proto,key,{configurable:!0,get:d.get,set(v){if(big(v))return;d.set.call(this,v)}})}catch(e){}};p(HTMLScriptElement.prototype,"text");p(Node.prototype,"textContent");p(Element.prototype,"innerHTML");const w=document.write;document.write=function(){try{if(Array.prototype.some.call(arguments,big))return}catch(e){}return w.apply(this,arguments)};const ac=Node.prototype.appendChild;Node.prototype.appendChild=function(n){try{if(n&&n.nodeType===3&&this&&this.nodeName==="SCRIPT"&&big(n.nodeValue))return n;if(n&&n.nodeName==="SCRIPT"&&big(n.textContent))return n}catch(e){}return ac.call(this,n)};const ib=Node.prototype.insertBefore;Node.prototype.insertBefore=function(n,r){try{if(n&&n.nodeType===3&&this&&this.nodeName==="SCRIPT"&&big(n.nodeValue))return n;if(n&&n.nodeName==="SCRIPT"&&big(n.textContent))return n}catch(e){}return ib.call(this,n,r)}}catch(e){}})()
@@ -53430,7 +53427,9 @@ kdnuggets.com##.kdnug-med-rectangle-ros
 kdnuggets.com##.kdnug-med-rectangle-ros-sidebar-2
 kdocs.cn##.business-list-wrap
 kdslife.com##.ad3,.mod_banner,.adsbygoogle
+kdslife.com##.game-zone-ad
 kdslife.com##.header-swiper
+kdslife.com##.sb-header-banner
 kdslife.com,pchome.net##.weixin
 ke.com##.app-down
 ke.com##.app_content
@@ -55014,8 +55013,6 @@ lowcygier.pl##body .top-background
 lowcygier.pl#$#body.background-image.background-screening .intro .header-widget { position: static!important; }
 lowcygier.pl#$#body.background-image.background-screening .intro { margin-bottom: 0 !important; }
 lowcytrofeow.pl,home.morele.net,gniezno24.com##.code-block
-lowendbox.com###menu > .bsa-rectangle-block
-lowendbox.com##.sidebar-ad-stack
 lowendspirit.com##.LesOffersPanel
 lowendtalk.com##.let-sidebar-stack
 lowes.com###lws_hp_recommendations_belowimage_1
@@ -59730,7 +59727,6 @@ open.online##.adv-banner-container
 open.spotify.com###leaderboard-ad-element
 openallurls.com##.articles-col > form ~ br
 openalternative.co#%#//scriptlet('json-prune', 'props.ads.*')
-openapk.net##.oa-ad
 opencart.com##.promotion-banner
 opencritic.com##.oc-jumbotron__ad
 opencritic.com##app-advertisement
@@ -60724,8 +60720,10 @@ pinflix.com,pornhd.com###inVidZone
 ping-test.net##.rek970x90
 ping.chinaz.com##.sth > .col-red
 ping0.cc###adjright
+ping0.cc###adkright
 ping0.cc##.aditems
 ping0.cc##.xeeles
+ping0.cc##.xfeles
 pinggu.org##.banner2015
 pinggu.org##.hdbanner
 pinggu.org##.index-somelinks
@@ -63045,7 +63043,6 @@ rediff.com##.advttext
 rediff.com##.boxadvtcontainer
 redircdn.com##.al
 redirect.khsm.io,re.two.re,noon.khsm.io##.ads
-redirectchecker.com##.ad-container-center
 redirectchecker.io##main > div > div.w-full:has(> div.mx-auto > p.tracking-wide)
 redketchup.io##.potato_sticky
 redketchup.io##.potato_viewer
@@ -66062,6 +66059,7 @@ sports.yahoo.com###mrt-node-Lead-7-Ad
 sports.yahoo.com###mrt-node-Secondary-0-Ad
 sports.yahoo.com###mrt-node-SecondaryRight-1-Ad
 sports.yahoo.com###mrt-node-SecondaryRight-3-Ad
+sports.yahoo.com###top_center-sports_970-container
 sports.yahoo.com##.Bgi\(sportsbook-header-bg\)
 sports.yahoo.com##.btm-sda
 sports.yahoo.com##.sda-ins
@@ -70580,7 +70578,6 @@ vid.crictime.com###HDVideo
 vid.onlymu.site##.tips
 vid2faf.*,vidplay.*,vidstream.*,vizcloud.*,mcloud.*,vizcloud2.*,vidstreamz.online#%#//scriptlet('remove-attr', 'data-ad-img|data-ad-target|data-id|data-p|data-cg', '#player-wrapper')
 vidara.to,vidara.so##div.mx-auto > div.relative:has(> span.tracking-wide)
-vidaraa.cc,bfgouwq.blog,ogbnequ.com,goqbiqgfas.com,vidara.to,net11.cc,oisauh.com,czzbgnw.com,allpornstream.com#%#//scriptlet('prevent-window-open')
 vidaraa.cc,bfgouwq.blog,ogbnequ.com,goqbiqgfas.com,vvaassjjav.xyz,fhjabs.com,gobsao8u.com,as9u7bgh9.com,g8w90qhngo.com,sugbaioug.com,gasobni.com,gaqghe.com,viderea.site,vidwara.*,vidwara.fit,vidwara.cc,vidarae.live,calyro.biz,vidmatrixa.com,vidchampions.com,vidavaca.cc,vindaz.shop,xca.cymru,vidara.to,vidara.so#%#//scriptlet('abort-current-inline-script', 'document.createElement', 'onerror')
 vidaraa.cc,bfgouwq.blog,ogbnequ.com,goqbiqgfas.com,vvaassjjav.xyz,fhjabs.com,gobsao8u.com,as9u7bgh9.com,g8w90qhngo.com,sugbaioug.com,gasobni.com,gaqghe.com,viderea.site,vidwara.*,vidwara.fit,vidwara.cc,vidarae.live,calyro.biz,vidmatrixa.com,vidchampions.com,vidavaca.cc,vindaz.shop,xca.cymru,vidara.to,vidara.so#%#//scriptlet('prevent-element-src-loading', 'script', 'googima.js')
 vidaraa.cc,bfgouwq.blog,ogbnequ.com,goqbiqgfas.com,vvaassjjav.xyz,fhjabs.com,gobsao8u.com,as9u7bgh9.com,g8w90qhngo.com,sugbaioug.com,gasobni.com,gaqghe.com,viderea.site,vidwara.*,vidwara.fit,vidwara.cc,vidarae.live,calyro.biz,vidmatrixa.com,vidchampions.com,vidavaca.cc,vindaz.shop,xca.cymru,vidara.to,vidara.so#%#//scriptlet('prevent-setTimeout', 'document.getElementsByTagName')
@@ -71534,6 +71531,7 @@ webgradients.com#$#.page_wrapper { padding-top: 450px !important; }
 webhd.co##.J_advert
 webhd.top##.justify-content-center.pt-2
 webjx.com###middleimg
+webkaka.com###adMatrixContainer
 webkaka.com###tdMidPic
 webkaka.com##.pNavigateAd
 webkaka.com##.pTopTextAd
@@ -71680,6 +71678,8 @@ westkentuckystar.com##.firstAdsFont
 westmanga.*##.kln
 westmanga.*#%#//scriptlet('abort-current-inline-script', '$', 'window.open')
 westmanga.me,indojavstream.com,yasir252.com,hepidrive.online#%#//scriptlet('prevent-window-open')
+westmanga.my##img.object-contain.cursor-pointer
+westmanga.my,vidaraa.cc,bfgouwq.blog,ogbnequ.com,goqbiqgfas.com,vidara.to,net11.cc,oisauh.com,czzbgnw.com,allpornstream.com#%#//scriptlet('prevent-window-open')
 westsiderag.com##.wests-widget
 westword.com##.SurveyLinkSlideModal
 westword.com##.a65vezphb1
@@ -72136,7 +72136,6 @@ workhouses.org.uk###inner-top-ad
 workora.space##.post-body > .container > .video-container:has(> .ad-offer)
 workora.space#%#//scriptlet('trusted-replace-node-text', 'script', 'playContent', '/let seconds = \d+;/', 'let seconds = 0;')
 workupload.com##.row > .text-center.col-md-6
-world-iptv.club##.wclub-article-ad
 world-iptv.club#@#.ad-slot
 world-iptv.club,schildempire.com,ibooks.to,fcportables.com,rogoyume.jp,grammarhow.com,televisiononline.gratis,hentailegendado.com,itpassportgokaku.com,doujinnote.com,h-donghua.xyz,alysse.dev,softfully.com,ebooksyard.com,otakuporn.com,swatalk.com,meicho.marcsimz.com,filecatchers.com,nudemasta.com,boredbat.com,veo-hentai.com,reit-hentai.com,fap-nation.com,myfilmyzilla.com,igay69.com,superpsx.com,questloops.com,imwmi.com,the-scorpions.com,oyunindir.club,ftuapps.io,wikibuff.com,ftuapps.dev,gorecenter.com,bdix.app,lacittadisalerno.it,tutsnode.org,m3uiptv.com,tutsnode.com,ebookbb.in,territorioleal.com,lilymanga.net,7daystodiemods.com,avitter.net,oceanofcompressed.xyz,crackedresource.com,peppe8o.com,trustmyscience.com,earnme.club,tipblogg.com,doctorrouter.ru,javnow.net,pasend.*,mettablog.com,threezly.com,safemodapk.com,truyenbanquyen.com,veganinja.hu,studydhaba.com,c4ddownload.com,blisseyhusband.in,gerardopandolfi.com,solotrend.net,nsw2u.*,alphagames4u.com,nawalakarsa.id,elektrikmen.com,doctorrouter.ru,politics-dz.com,hdhub4u.cc,apkmaza.net,wristreview.com,freewebcart.com,mashtips.com#%#//scriptlet('abort-on-property-write', 'ai_front')
 world-weather.info##.ww-cont-top-ban
@@ -78657,6 +78656,7 @@ zzzyk.com###Tinfo
 ||camvideos.tv/tpd.png
 ||camwhores.video/t6e6d2454fa5.js
 ||camxpress.com/api/metrics
+||can-live.com/promo/vast.php
 ||canada.com/js/analytics/
 ||canadapost-postescanada.ca^$doc,removeparam=abid
 ||canadapost-postescanada.ca^$doc,removeparam=bid
@@ -84009,7 +84009,6 @@ zzzyk.com###Tinfo
 ||i-gamer.net/promo_
 ||i-gamer.net^$domain=cartoonmad.com
 ||i-imgur-com.cdn.ampproject.org/i/s/s2.fastlycdn.xyz/$domain=xoilac23.net
-||i-loadzone.com/wp-admin/admin-ajax.php?action=ilz_ads_manager_
 ||i-moviehd.com/wp-content/uploads/*/*/*.gif
 ||i-part.com.tw/js2/newShineStar
 ||i-services.net^*/compteur.php?
@@ -86197,6 +86196,7 @@ zzzyk.com###Tinfo
 ||libero.it/search/abin/ajaxtrace?
 ||libero.it^*/counter.php?
 ||liberty.schip.io/liberty-metrics/
+||libertycity.net/q9e/d/
 ||libhunt.com/api/ahoy/event
 ||libs.outbrain.com/video/$third-party
 ||libs.platform.californiatimes.com/meteringjs/
@@ -88430,6 +88430,7 @@ zzzyk.com###Tinfo
 ||omio.com^$removeparam=landing_referrer
 ||omlube.com/O/1000970O3001405O1O.js
 ||omnie.ai/api/ddMetric
+||omoiko.com/js/popunder.js
 ||omonoia24.com/wp-content/uploads/*.gif
 ||omonoia24.com/wp-content/uploads/*/PANIKOS-*.png
 ||omsnative.de/tracking/
@@ -88525,7 +88526,6 @@ zzzyk.com###Tinfo
 ||openalternative.co^*/ads/
 ||openapi-mobile.youku.com/statis^$app=com.huawei.hwvplayer.youku
 ||openapi.youku.com/router^$app=com.huawei.hwvplayer.youku
-||openapk.net/assets/affiliate-units.js
 ||openapk.net/include/affiliate-units.js
 ||opencart.com/application/view/image/banner/
 ||opendesktop.org/l/fp
@@ -92438,7 +92438,6 @@ zzzyk.com###Tinfo
 ||streamelements.com/z/i.js
 ||streamelements.com/z/s.js
 ||streamelements.com/z/t
-||streamen.com/avy-smart.online^
 ||streamen.com/exports/$third-party
 ||streamex.hn/pop.js
 ||streamex.sh/pop.js
@@ -94819,6 +94818,7 @@ zzzyk.com###Tinfo
 ||westca.com/server/
 ||weste.net/js/showpagead.js
 ||westernjournal.com/_scrybr/v*/display/modals.json
+||westmanga.my/img/0ads/
 ||weszlo.com/cdn-cgi/image/quality=*,format=auto/*/canalpluswidzew.jpg
 ||weszlo.com/cdn-cgi/image/quality=*,format=auto/wp-content/uploads/*/cashback*.png
 ||weszlo.com/wp-content/themes/weszlo/questpass.js
@@ -95610,7 +95610,6 @@ zzzyk.com###Tinfo
 ||xtremetop100.com/images/right_adspot2.jpg
 ||xtv.cz/api/v3/log/
 ||xuehi.cn/reward/reward
-||xuepsdnruccha.websiteexports/$third-party
 ||xuexila.com^*-xxl.js
 ||xunlei.com/api/stat/rt/js?
 ||xunsu.cc/js/indexbottom.js
